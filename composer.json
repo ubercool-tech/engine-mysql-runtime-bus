@@ -1,0 +1,27 @@
+{
+  "name": "ubercool-tech/engine-mysql-runtime-bus",
+  "description": "Simple Architecture Framework MySQL Runtime Bus Component",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Engine\\RuntimeBus\\MySQL\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Sergei Rybakov",
+      "email": "ubercool.tech@gmail.com"
+    }
+  ],
+  "require": {
+    "ubercool-tech/engine-core": "^2.0.1",
+    "ubercool-tech/engine-runtime-bus": "^1.0.1",
+    "ubercool-tech/engine-mysql": "^1.0.1"
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
